@@ -1,8 +1,8 @@
 {
-  "contributions": 3255,
-  "activeDays": 241,
-  "repositories": 29,
-  "stars": 146,
+  "contributions": 3273,
+  "activeDays": 242,
+  "repositories": 31,
+  "stars": 147,
   "repoStars": {
     "Chumbayoumba/AuraFlow": 0,
     "Chumbayoumba/Chumbayoumba": 1,
@@ -20,7 +20,7 @@
     "Chumbayoumba/free-mtproto-proxy": 7,
     "Chumbayoumba/free-telegram-proxy": 1,
     "Chumbayoumba/glushilok": 1,
-    "Chumbayoumba/free-telegram-proxy-russia-2026": 108,
+    "Chumbayoumba/free-telegram-proxy-russia-2026": 109,
     "Chumbayoumba/goida-win": 3,
     "Chumbayoumba/cursor-crew-bridge": 2,
     "Chumbayoumba/claudecookie": 0,
@@ -32,6 +32,8 @@
     "Chumbayoumba/telegram-webproxy-guide": 3,
     "Chumbayoumba/claude-code-api-credits": 2,
     "Chumbayoumba/voprosy-na-sobesedovanii": 0,
-    "Chumbayoumba/sports-prediction-model": 0
+    "Chumbayoumba/sports-prediction-model": 0,
+    "Chumbayoumba/primery-rezyume": 0,
+    "Chumbayoumba/soprovoditelnoe-pismo": 0
   }
 }
