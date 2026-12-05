@@ -1,7 +1,7 @@
 {
-  "gpus": 9251,
-  "models": 115,
-  "countries": 70,
+  "gpus": 10407,
+  "models": 114,
+  "countries": 69,
   "fromRub": 5.7,
-  "date": "2026-12-04"
+  "date": "2026-12-05"
 }
